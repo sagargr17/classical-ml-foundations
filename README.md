@@ -25,7 +25,7 @@ From-scratch algorithm implementations and end-to-end tabular machine learning p
 
 ## Setup & Usage
 
-## citesion 
+## Citesion 
 
 - Machine Learning For Absolute Beginners Oliver Theobald
 - https://www.deeplearningbook.org/ 
